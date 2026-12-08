@@ -1,12 +1,10 @@
-<p align="center">
+ <p align="center">
   <img src="./GojoDark_Banner.png" width="100%" alt="GojoDark Banner">
 </p>
 
-🎮 Games &nbsp;•&nbsp; 💻 Programação &nbsp;•&nbsp; ⚙️ Tecnologia
+🎮 Games &nbsp;•&nbsp; 💻 Programação &nbsp;•&nbsp; ⚙️ Tecnologia &nbsp;•&nbsp; 🎶 Música
 
 **Transformando ideias em projetos que eu realmente gostaria de usar.**
-
-</div>
 
 ---
 
@@ -14,20 +12,20 @@
 
 Sou **Victor**, também conhecido como **GojoDark**.
 
-Curto **programação, tecnologia e games**, principalmente quando posso transformar uma ideia em algo que realmente funciona.
+Gosto de programação, tecnologia, games e música. Tenho interesse em criar coisas próprias, experimentar novas ideias e transformar conceitos em projetos funcionais.
 
-Grande parte dos meus projetos começa com uma pergunta simples:
+Grande parte das minhas ideias começa com uma pergunta simples:
 
-> **“Isso seria útil... então por que não criar?”**
+> **"Isso seria útil... então por que não criar?"**
 
-Atualmente desenvolvendo **VØIDCORE** e **Nightcall**.
+Atualmente, desenvolvo projetos como **VØIDCORE** e **Nightcall**, além de explorar a criação musical com o **THELORYN**.
 
 ---
 
 ## ⚙️ Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode" alt="Tecnologias">
 </p>
 
 ---
@@ -42,7 +40,7 @@ Plataforma de ferramentas e utilidades para jogadores de FPS.
 
 `Sensibilidade` • `Crosshair` • `Configurações` • `Ferramentas para FPS`
 
-➡️ **[Ver VØIDCORE](https://github.com/GojoDark/V-IDCORE)**
+➡️ **[Acessar repositório](https://github.com/GojoDark/V-IDCORE)**
 
 <br>
 
@@ -52,23 +50,35 @@ Plataforma própria de comunicação para conversar, jogar e criar comunidades.
 
 `Conversas` • `Amigos` • `Chamadas` • `Compartilhamento de tela` • `Comunidades`
 
-➡️ **[Ver Nightcall](https://github.com/GojoDark/Nightcall)**
+➡️ **[Acessar repositório](https://github.com/GojoDark/Nightcall)**
+
+---
+
+## 🎶 Música
+
+A música também faz parte dos meus projetos criativos.
+
+### THELORYN
+
+Projeto musical independente dedicado à criação de músicas, álbuns e experiências sonoras.
+
+**INSTINTO — ÁLBUM 2026**
+
+`Composição` • `Produção musical` • `Álbuns autorais`
+
+Em desenvolvimento: um espaço para reunir meus lançamentos, músicas e playlists.
 
 ---
 
 ## 🎮 Interesses
 
-`🎮 Games` &nbsp;
-`💻 Programação` &nbsp;
-`⚙️ Tecnologia` &nbsp;
-`🎯 FPS`
+`🎮 Games` &nbsp; `🎯 FPS` &nbsp; `💻 Programação`
 
-`🤖 Inteligência Artificial` &nbsp;
-`🔧 Modding` &nbsp;
-`🌐 Desenvolvimento Web`
+`🤖 Inteligência Artificial` &nbsp; `🔧 Modding`
 
-`🖥️ Hardware & Software` &nbsp;
-`🛠️ Projetos próprios`
+`🌐 Desenvolvimento Web` &nbsp; `🖥️ Hardware & Software`
+
+`🎶 Música` &nbsp; `🎧 Composição` &nbsp; `🛠️ Projetos próprios`
 
 ---
 
@@ -76,7 +86,7 @@ Plataforma própria de comunicação para conversar, jogar e criar comunidades.
 
 ## GOJODARK
 
-`GAMES // CODE // TECH`
+`GAMES // CODE // TECH // MUSIC`
 
 **Criar. Testar. Quebrar. Melhorar.**
 
