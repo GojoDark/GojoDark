@@ -66,7 +66,19 @@ Projeto musical independente dedicado à criação de músicas, álbuns e experi
 
 `Composição` • `Produção musical` • `Álbuns autorais`
 
-Em desenvolvimento: um espaço para reunir meus lançamentos, músicas e playlists.
+### 🎧 Todas as Músicas
+
+Uma coleção com **28 músicas**, reunidas em uma única playlist.
+
+<p align="center">
+  <a href="https://youtube.com/playlist?list=PLx0sLgpyYbCqZ2fXv9X-dysYk20OI-R0y&si=rN74DivJ8ZvbBq3u">
+    <img src="https://img.shields.io/badge/YouTube-OUVIR%20AS%2028%20M%C3%9ASICAS-181818?style=for-the-badge&logo=youtube&logoColor=white" alt="Ouvir todas as músicas">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@THELORYN">Canal oficial THELORYN</a>
+</p>
 
 ---
 
